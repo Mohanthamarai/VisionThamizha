@@ -1,0 +1,62 @@
+{
+  "held_out_test_metrics": {
+    "loss": 1.0788,
+    "accuracy": 0.5,
+    "macro_f1": 0.4171,
+    "weighted_f1": 0.4171,
+    "per_class": {
+      "SUPPORTS": {
+        "precision": 0.4884,
+        "recall": 0.7,
+        "f1": 0.5753,
+        "support": 30
+      },
+      "CONTRADICTS": {
+        "precision": 0.5111,
+        "recall": 0.7667,
+        "f1": 0.6133,
+        "support": 30
+      },
+      "NEUTRAL": {
+        "precision": 0.5,
+        "recall": 0.0333,
+        "f1": 0.0625,
+        "support": 30
+      }
+    },
+    "confusion_matrix": {
+      "SUPPORTS": {
+        "SUPPORTS": 21,
+        "CONTRADICTS": 8,
+        "NEUTRAL": 1
+      },
+      "CONTRADICTS": {
+        "SUPPORTS": 7,
+        "CONTRADICTS": 23,
+        "NEUTRAL": 0
+      },
+      "NEUTRAL": {
+        "SUPPORTS": 15,
+        "CONTRADICTS": 14,
+        "NEUTRAL": 1
+      }
+    },
+    "language_breakdown": {
+      "ta": {
+        "samples": 45,
+        "accuracy": 0.4444,
+        "macro_f1": 0.3842
+      },
+      "en": {
+        "samples": 45,
+        "accuracy": 0.5556,
+        "macro_f1": 0.4452
+      }
+    },
+    "total_samples": 90
+  },
+  "trained_at": "2026-10-31 00:43:16",
+  "trainable_parameters": 57295875,
+  "training_samples": 260,
+  "test_samples": 90
+}

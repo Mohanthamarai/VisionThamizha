@@ -1,0 +1,3 @@
+"""Vision Thamizha Deep Learning Microservice."""
+__version__ = "1.0.0"
+

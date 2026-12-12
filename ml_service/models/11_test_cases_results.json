@@ -1,0 +1,85 @@
+{
+  "case_1_english_claim": {
+    "claim": "Tata Electronics is setting up a semiconductor fab in Dholera Gujarat.",
+    "assessment": "SEARCH_UNAVAILABLE",
+    "confidence": null,
+    "muril_applied": null,
+    "muril_status": null,
+    "evidence_count": 0,
+    "latency_ms": 10863.295699993614
+  },
+  "case_2_tamil_claim": {
+    "claim": "அரசு ஊழியர்களுக்கு அகவிலைப்படி 4% உயர்த்தப்பட்டுள்ளது.",
+    "assessment": "SEARCH_UNAVAILABLE",
+    "confidence": null,
+    "muril_applied": null,
+    "muril_status": null,
+    "evidence_count": 0,
+    "latency_ms": 1343.3914000052027
+  },
+  "case_3_english_ocr": {
+    "reference": "VISION THAMIZHA FACT CHECK",
+    "extracted": "VISION THAMIZHA FACT CHECI",
+    "confidence": 0.7295,
+    "languages": [
+      "en"
+    ],
+    "latency_ms": 1657.8065000067
+  },
+  "case_4_tamil_ocr": {
+    "reference": "செய்தி உண்மை சரிபார்ப்பு",
+    "extracted": "சயெதி உண்ம சைரிபார்ப்பு",
+    "confidence": 0.5384,
+    "languages": [
+      "ta"
+    ],
+    "latency_ms": 1232.3139000218362
+  },
+  "case_5_english_speech_asr": {
+    "transcript": "And so my fellow Americans, ask not what your country can do for you, ask what you can do for your country.",
+    "language": "en",
+    "probability": 1,
+    "latency_ms": 1188.2469000120182
+  },
+  "case_6_tamil_speech_asr": {
+    "transcript": "வணக்கம் இது விஷென் தமிரா உண்மை சரி பார்பு சோதனை",
+    "language": "ta",
+    "probability": 1,
+    "latency_ms": 1381.1841000278946
+  },
+  "case_7_genuine_face": {
+    "faces_detected": 1,
+    "manipulation_probability": 0,
+    "deepfake_status": "NO_CLEAR_MANIPULATION_DETECTED",
+    "is_calibrated": false,
+    "latency_ms": 14191.075699985959
+  },
+  "case_8_manipulated_face": {
+    "faces_detected": 1,
+    "manipulation_probability": 0,
+    "deepfake_status": "NO_CLEAR_MANIPULATION_DETECTED",
+    "is_calibrated": false,
+    "latency_ms": 2834.805899998173
+  },
+  "case_9_genuine_speech": {
+    "spoof_status": "INCONCLUSIVE",
+    "spoof_probability": null,
+    "is_calibrated": false,
+    "explanation": "AASIST analysis: INCONCLUSIVE (CM score: -2.01). Bandlimited acoustic channel detected (High-frequency ratio: 0.01%). Channel mismatch with ASVspoof 2019 SincNet. Historical analog noise, vinyl hiss, or telephone bandwidth creates spectral characteristics that mimic vocoder artifacts on uncalibrated models. Declaring spoof would be a false positive. Verdict: INCONCLUSIVE.",
+    "latency_ms": 2334.2972999962512
+  },
+  "case_10_synthetic_speech": {
+    "spoof_status": "SPOOF_DETECTED",
+    "spoof_probability": 0.9941,
+    "is_calibrated": false,
+    "explanation": "AASIST analysis: SPOOF_DETECTED (Spoof probability: 99.41%, CM score: -5.13). EXPERIMENTAL: Trained on ASVspoof 2019 LA benchmark. Advisory signal only.",
+    "latency_ms": 2361.279300006572
+  },
+  "case_11_video_with_faces": {
+    "frames_analyzed": 2,
+    "deepfake_status": "INCONCLUSIVE",
+    "is_calibrated": false,
+    "explanation": "Analyzed 2 keyframes across 2.0s. No human faces detected in any frame. Verdict: INCONCLUSIVE.",
+    "latency_ms": 75.25260001420975
+  }
+}

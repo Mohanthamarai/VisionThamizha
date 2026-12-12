@@ -1,0 +1,64 @@
+{
+  "model_name": "google/muril-base-cased (Fine-Tuned)",
+  "task": "Claim-Evidence Natural Language Inference (Bilingual Tamil & English)",
+  "checkpoint_dir": "ml_service/models/muril_nli",
+  "device": "cpu",
+  "metrics": {
+    "loss": 1.0979,
+    "accuracy": 0.3333,
+    "macro_f1": 0.1667,
+    "weighted_f1": 0.1667,
+    "macro_precision": 0.1111,
+    "macro_recall": 0.3333,
+    "per_class": {
+      "SUPPORTS": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 30
+      },
+      "CONTRADICTS": {
+        "precision": 0.3333,
+        "recall": 1.0,
+        "f1": 0.5,
+        "support": 30
+      },
+      "NEUTRAL": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 30
+      }
+    },
+    "confusion_matrix": {
+      "SUPPORTS": {
+        "SUPPORTS": 0,
+        "CONTRADICTS": 30,
+        "NEUTRAL": 0
+      },
+      "CONTRADICTS": {
+        "SUPPORTS": 0,
+        "CONTRADICTS": 30,
+        "NEUTRAL": 0
+      },
+      "NEUTRAL": {
+        "SUPPORTS": 0,
+        "CONTRADICTS": 30,
+        "NEUTRAL": 0
+      }
+    },
+    "language_breakdown": {
+      "ta": {
+        "samples": 45,
+        "accuracy": 0.3333,
+        "macro_f1": 0.1667
+      },
+      "en": {
+        "samples": 45,
+        "accuracy": 0.3333,
+        "macro_f1": 0.1667
+      }
+    },
+    "total_samples": 90
+  }
+}
